@@ -1,8 +1,8 @@
 {
   "package": "io.inkatelier.home",
-  "versionCode": 19,
-  "versionName": "1.18.0",
-  "apkUrl": "https://raw.githubusercontent.com/Black-Dark/Ink-Atelier-Releases/main/Ink-Atelier-Launcher-v1.18.apk",
-  "sha256": "7a29b0ebc92ac074848e7d09ed708bc2e995bce6de14a6061a9dbf02df93dd0d",
+  "versionCode": 20,
+  "versionName": "1.19.0",
+  "apkUrl": "https://raw.githubusercontent.com/Black-Dark/Ink-Atelier-Releases/main/Ink-Atelier-Launcher-v1.19.apk",
+  "sha256": "0a0bddb75c7c9ed9a4f8e13c01c3b4ea5c3f9dcd74c3f9c3fb885e0ab43b24d3",
   "bytes": 5110855
 }
