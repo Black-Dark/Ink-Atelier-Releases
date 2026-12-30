@@ -1,8 +1,8 @@
 {
   "package": "io.inkatelier.fixed",
-  "versionCode": 34,
-  "versionName": "1.33.0-fixed",
-  "apkUrl": "https://raw.githubusercontent.com/Black-Dark/Ink-Atelier-Releases/main/Ink-Atelier-Fixed-v1.33.apk",
-  "sha256": "c04ef3af8f27bb0e940e06c07c185839dd80649cf200f628a195c5b26b15ad97",
-  "bytes": 12884114
+  "versionCode": 35,
+  "versionName": "1.34.0-fixed",
+  "apkUrl": "https://raw.githubusercontent.com/Black-Dark/Ink-Atelier-Releases/main/Ink-Atelier-Fixed-v1.34.apk",
+  "sha256": "d7b2e5c3d5366443c879a920ad893ba776cc53306896a37ab1970f27c16a5aae",
+  "bytes": 12900498
 }
